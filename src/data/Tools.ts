@@ -560,6 +560,41 @@ export const tools: Tool[] = [
     ]
   },
   {
+    slug: "remio",
+    name: "Remio",
+    description: "Local-first AI memory and personal knowledge base for files, webpages, recordings, emails, messages, images, and notes.",
+    category: "AI Productivity",
+    affiliateUrl: "https://remio.ai/",
+    imageUrl: "/images/remio.png",
+    isNew: true,
+    pricing: {
+      freeTier: "Freemium desktop app"
+    },
+    commissionRate: "N/A",
+    commissionType: "Official website",
+    cookieDuration: "N/A",
+    whyPromote: [
+      "Strong fit for personal knowledge management and AI productivity",
+      "Local-first workflow for sensitive personal context",
+      "Parses many work formats into local indexes and vectors",
+      "Reduces repeated folder scanning and whole-document prompt loading"
+    ],
+    keyFeatures: [
+      "Local-first AI memory",
+      "Personal knowledge-base indexing",
+      "File, webpage, recording, email, message, image, and note parsing",
+      "Focused personal-context retrieval",
+      "CLI and agent-skill interfaces through the desktop client"
+    ],
+    targetAudience: [
+      "Researchers and students",
+      "Knowledge workers",
+      "AI agent users",
+      "Founders and operators",
+      "People managing files, meetings, emails, and notes"
+    ]
+  },
+  {
     slug: "otter-ai",
     name: "Otter.ai",
     description: "AI meeting transcription and note-taking with real-time collaboration.",
